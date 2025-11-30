@@ -1,0 +1,7 @@
+{
+  "project_name": "rust",
+  "language": "Rust",
+  "created_at": "2025-11-28T01:01:36Z",
+  "notes": "No special constraints, standard Rust with Cargo",
+  "sample_file": "sample.txt"
+}

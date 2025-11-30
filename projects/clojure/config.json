@@ -1,0 +1,7 @@
+{
+  "project_name": "clojure",
+  "language": "Clojure",
+  "created_at": "2025-11-28T01:05:24Z",
+  "notes": "No special constraints, standard Clojure with Leiningen",
+  "sample_file": "sample.txt"
+}

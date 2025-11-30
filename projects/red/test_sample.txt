@@ -1,0 +1,102 @@
+Hamburg;12.0
+Bulawayo;8.9
+Palembang;38.8
+St. John's;15.2
+Cracow;12.6
+Bridgetown;26.9
+Istanbul;6.2
+Roseau;34.4
+Conakry;31.2
+Istanbul;23.0
+Stockholm;-2.3
+Lagos;33.1
+Tokyo;18.5
+Sydney;24.7
+Mumbai;35.2
+Cairo;28.9
+London;11.4
+New York;14.8
+Paris;13.2
+Berlin;9.7
+Moscow;-5.1
+Beijing;7.3
+Singapore;31.5
+Dubai;42.1
+Toronto;-1.8
+Mexico City;19.3
+São Paulo;22.6
+Buenos Aires;17.9
+Cape Town;20.4
+Nairobi;23.8
+Seoul;10.2
+Bangkok;34.6
+Jakarta;32.1
+Manila;33.7
+Hanoi;25.4
+Karachi;36.8
+Tehran;15.6
+Baghdad;38.2
+Riyadh;41.5
+Ankara;8.4
+Athens;21.7
+Rome;19.8
+Madrid;16.3
+Lisbon;18.1
+Amsterdam;10.9
+Brussels;11.2
+Vienna;12.8
+Prague;7.9
+Warsaw;4.6
+Budapest;13.4
+Bucharest;11.7
+Sofia;9.3
+Zagreb;14.1
+Belgrade;15.9
+Sarajevo;10.5
+Skopje;16.7
+Tirana;18.4
+Podgorica;17.2
+Ljubljana;12.3
+Bratislava;11.8
+Tallinn;-0.4
+Riga;1.2
+Vilnius;2.8
+Minsk;0.9
+Kyiv;3.7
+Chisinau;8.2
+Tbilisi;14.5
+Yerevan;11.3
+Baku;16.9
+Almaty;5.4
+Tashkent;12.7
+Bishkek;7.8
+Dushanbe;19.2
+Ashgabat;24.6
+Kabul;9.1
+Islamabad;22.3
+New Delhi;29.8
+Dhaka;28.4
+Colombo;30.2
+Kathmandu;18.7
+Thimphu;8.6
+Yangon;32.9
+Vientiane;31.4
+Phnom Penh;33.2
+Kuala Lumpur;30.8
+Bandar Seri Begawan;31.9
+Dili;29.5
+Canberra;16.4
+Wellington;12.1
+Suva;27.3
+Port Moresby;28.7
+Honiara;29.1
+Port Vila;26.8
+Apia;28.3
+Nuku'alofa;25.7
+Tarawa;30.4
+Majuro;29.8
+Palikir;28.9
+Melekeok;29.6
+Funafuti;30.1
+Hamburg;-3.7
+Istanbul;31.2

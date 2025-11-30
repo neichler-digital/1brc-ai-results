@@ -1,0 +1,5 @@
+{:paths ["src"]
+ :deps {}
+ :aliases {:run {:main-opts ["-m" "onebrc.core"]}
+           :uberjar {:extra-deps {com.github.seancorfield/depstar {:mvn/version "2.1.303"}}
+                     :main-opts ["-m" "hf.depstar.uberjar" "target/onebrc.jar" "-m" "onebrc.core"]}}}

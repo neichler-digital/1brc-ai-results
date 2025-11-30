@@ -1,0 +1,44 @@
+# Build artifacts
+
+# Object files
+*.o
+
+# Java bytecode
+*.class
+
+# OCaml compiled files
+*.cmi
+*.cmx
+*.cmo
+*.cma
+*.cmxa
+
+# Compiled binaries (common names in this repo)
+main
+1brc
+
+# Jai build cache
+.build/
+
+# Clojure classpath cache
+.cpcache/
+
+# Rust target directory (if present)
+target/
+
+# Nim cache
+nimcache/
+
+# Zig cache
+zig-cache/
+.zig-cache/
+
+# Exception: keep libbacktrace for Jai implementations
+!**/libbacktrace.so*
+
+# Output files (generated from test data)
+output.txt
+output_*.txt
+expected_*.txt
+o.txt
+e.txt
